@@ -42,6 +42,7 @@
 
     casks = [
       "claude"
+      "devin-desktop"
       "ghostty"
       "openusage"
       "roblox"
