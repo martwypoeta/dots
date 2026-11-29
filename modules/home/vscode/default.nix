@@ -30,13 +30,10 @@ in {
     # installed and updated by homebrew
     package = null;
     mutableExtensionsDir = true;
-
-    profiles.default = {
-      userSettings = ./settings.json;
-      # stays writable, declared keys win again on every switch
-      mutableUserSettings = true;
-    };
   };
+
+  # stays writable, declared keys win again on every switch
+  home.mergeJson."Library/Application Support/Code/User/settings.json" = ./settings.json;
 
   home.activation.vscodeExtensions = lib.hm.dag.entryAfter ["writeBoundary"] ''
     run ${lib.getExe syncExtensions} ${lib.escapeShellArgs extensions}

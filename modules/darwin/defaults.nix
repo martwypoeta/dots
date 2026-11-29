@@ -11,6 +11,8 @@
       NSAutomaticPeriodSubstitutionEnabled = false;
       NSAutomaticQuoteSubstitutionEnabled = false;
       NSAutomaticSpellingCorrectionEnabled = false;
+      # save to disk by default instead of iCloud
+      NSDocumentSaveNewDocumentsToCloud = false;
     };
 
     dock = {
@@ -41,6 +43,7 @@
       # search the current folder, not the whole mac
       FXDefaultSearchScope = "SCcf";
       FXRemoveOldTrashItems = true;
+      # icon view
       FXPreferredViewStyle = "icnv";
       NewWindowTarget = "Other";
       NewWindowTargetPath = "file://${config.users.users.${config.system.primaryUser}.home}/Downloads/";
@@ -57,11 +60,19 @@
       ShowDayOfWeek = true;
     };
     screencapture.target = "clipboard";
+    # custom lock screen message
+    loginwindow.LoginwindowText = "hewwo? (˶ᵔ ᵕ ᵔ˶)";
+    # disable the "app downloaded from the internet" prompt
+    LaunchServices.LSQuarantine = false;
 
     # keys with no first-class option
     CustomUserPreferences = {
-      # 1 is orange (-1 graphite, 0 red, 2 yellow, 3 green, 4 blue, 5 purple, 6 pink)
-      NSGlobalDomain.AppleAccentColor = 1;
+      NSGlobalDomain = {
+        # 1 is orange (-1 graphite, 0 red, 2 yellow, 3 green, 4 blue, 5 purple, 6 pink)
+        AppleAccentColor = 1;
+        # liquid glass slider, 0 is clear and 1 is fully tinted
+        NSGlassTintAmount = 1.0;
+      };
 
       "com.apple.finder".ShowRecentTags = false;
       "com.apple.Music".userWantsPlaybackNotifications = false;
