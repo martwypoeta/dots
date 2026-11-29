@@ -44,7 +44,6 @@
       "claude"
       "devin-desktop"
       "ghostty"
-      "openusage"
       "roblox"
       "t3-code"
       "vesktop"
