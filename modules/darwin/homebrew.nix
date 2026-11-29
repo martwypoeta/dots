@@ -42,7 +42,6 @@
 
     casks = [
       "claude"
-      "devin-desktop"
       "ghostty"
       "roblox"
       "t3-code"

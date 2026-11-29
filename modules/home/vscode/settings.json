@@ -1,12 +1,10 @@
 {
-  // font & editor basics
   "editor.fontFamily": "Input Mono",
   "editor.fontSize": 15,
   "editor.cursorBlinking": "expand",
   "editor.stickyScroll.enabled": false,
   "editor.minimap.enabled": false,
 
-  // terminal & workbench
   "terminal.integrated.fontSize": 15,
   "terminal.integrated.cursorBlinking": true,
   "terminal.integrated.cursorStyle": "line",
@@ -25,7 +23,6 @@
   },
   "workbench.experimental.modernUIEditorTabStyle": "pill",
 
-  // explorer & files
   "explorer.confirmDelete": false,
   "explorer.confirmDragAndDrop": false,
   "explorer.confirmPasteNative": false,
@@ -33,13 +30,11 @@
   "files.simpleDialog.enable": true,
   "security.workspace.trust.enabled": false,
 
-  // git & github
   "git.enableSmartCommit": true,
   "git.confirmSync": false,
   "git.autofetch": true,
   "git.openRepositoryInParentFolders": "always",
 
-  // copilot & chat
   "github.copilot.nextEditSuggestions.enabled": true,
   "github.copilot.chat.agent.autoFix": true,
   "chat.editing.confirmEditRequestRemoval": false,
@@ -54,10 +49,8 @@
   "sessions.chat.experimental.agentsPickerInAttachContextMenu": true,
   "agents.voice.enabled": true,
 
-  // extensions
   "extensions.ignoreRecommendations": true,
 
-  // updates
   "update.mode": "none",
   "update.showReleaseNotes": false
 }
