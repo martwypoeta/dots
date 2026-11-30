@@ -8,7 +8,7 @@
     ./shell.nix
     ./t3-code
     ./vesktop
-    ./vscode
+    ./zed
   ];
 
   home.stateVersion = "25.11";

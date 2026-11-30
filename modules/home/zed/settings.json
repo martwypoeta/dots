@@ -1,0 +1,49 @@
+{
+  "auto_install_extensions": {
+    "astro": true,
+    "catppuccin-icons": true,
+    "nix": true,
+    "vitesse-theme-refined": true,
+    "vue": true
+  },
+  "theme": {
+    "mode": "system",
+    "light": "Vitesse Refined Light Soft",
+    "dark": "Vitesse Refined Dark Soft"
+  },
+  "icon_theme": {
+    "mode": "system",
+    "light": "Catppuccin Latte",
+    "dark": "Catppuccin Mocha"
+  },
+  "buffer_font_family": "Input Mono",
+  "buffer_font_size": 15,
+  "cursor_blink": true,
+  "sticky_scroll": {
+    "enabled": false
+  },
+  "minimap": {
+    "show": "never"
+  },
+  "ensure_final_newline_on_save": true,
+  "session": {
+    "trust_all_worktrees": true
+  },
+  "project_panel": {
+    "dock": "left",
+    "sticky_scroll": false
+  },
+  "git_panel": {
+    "dock": "left"
+  },
+  "outline_panel": {
+    "button": false
+  },
+  "disable_ai": true,
+  "terminal": {
+    "font_size": 15,
+    "blinking": "on",
+    "cursor_shape": "bar"
+  },
+  "auto_update": false
+}
