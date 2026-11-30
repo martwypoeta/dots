@@ -2,7 +2,7 @@
 
 **OS:** macOS 27, managed with [nix-darwin](https://github.com/nix-darwin/nix-darwin) and [home-manager](https://github.com/nix-community/home-manager)
 
-**Editor:** [VS Code](#editor)
+**Editor:** [Zed](#editor)
 
 **Terminal:** [Ghostty](https://ghostty.org/) ([config](modules/home/ghostty.nix))
 
@@ -34,24 +34,12 @@ GUI apps are Homebrew casks, CLI tools come from nixpkgs, never both. Homebrew i
 
 ## Editor
 
-[VS Code](https://code.visualstudio.com/) ([config](modules/home/vscode)). Settings are linked from the repo. Extensions are installed from the Marketplace on switch and VS Code keeps them updated.
+[Zed](https://zed.dev/) ([config](modules/home/zed)). Settings are merged from the repo and extensions are auto-installed via `auto_install_extensions`.
 
-- Theme: [Vitesse Dark Soft](https://marketplace.visualstudio.com/items?itemName=antfu.theme-vitesse)
-- Icons: [Catppuccin Icons](https://marketplace.visualstudio.com/items?itemName=Catppuccin.catppuccin-vsc-icons)
+- Theme: [Vitesse Theme Refined](https://github.com/colinlienard/zed-vitesse-theme-refined) (`Vitesse Refined Dark Soft` / `Light Soft`)
+- Icons: Catppuccin Icons (`Catppuccin Mocha` / `Latte`)
 - Font: Input Mono (see [Font license](#font-license))
-
-<details>
-<summary>all extensions (click)</summary>
-
-- [Nix IDE](https://marketplace.visualstudio.com/items?itemName=jnoortheen.nix-ide)
-- [Python](https://marketplace.visualstudio.com/items?itemName=ms-python.python), Pylance, Debugpy and Python Environments
-- [Astro](https://marketplace.visualstudio.com/items?itemName=astro-build.astro-vscode)
-- [Vue (Volar)](https://marketplace.visualstudio.com/items?itemName=Vue.volar)
-- [Color Highlight](https://marketplace.visualstudio.com/items?itemName=naumovs.color-highlight)
-- [CodeSnap](https://marketplace.visualstudio.com/items?itemName=adpyke.codesnap)
-- Open in GitHub, two flavours
-
-</details>
+- Extensions: `nix`, `astro`, `vue`
 
 ## Browser
 
