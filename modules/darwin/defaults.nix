@@ -1,4 +1,8 @@
-{config, ...}: {
+{
+  config,
+  lib,
+  ...
+}: {
   system.defaults = {
     NSGlobalDomain = {
       AppleInterfaceStyle = "Dark";
@@ -66,6 +70,13 @@
     LaunchServices.LSQuarantine = false;
 
     # keys with no first-class option
+    CustomSystemPreferences = {
+      # disable Siri / Writing Tools floating lightweight UI in macOS 27
+      "/Library/Preferences/FeatureFlags/Domain/WritingTools" = {
+        LightweightUI_macOS.Enabled = false;
+      };
+    };
+
     CustomUserPreferences = {
       NSGlobalDomain = {
         # 1 is orange (-1 graphite, 0 red, 2 yellow, 3 green, 4 blue, 5 purple, 6 pink)
@@ -94,4 +105,9 @@
       };
     };
   };
+
+  # defaults write fails if the FeatureFlags/Domain directory doesn't exist yet
+  system.activationScripts.defaults.text = lib.mkBefore ''
+    mkdir -p /Library/Preferences/FeatureFlags/Domain
+  '';
 }
