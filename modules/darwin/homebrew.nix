@@ -46,7 +46,7 @@
       "roblox"
       "t3-code"
       "vesktop"
-      "visual-studio-code"
+      "zed"
       "zen"
     ];
 
