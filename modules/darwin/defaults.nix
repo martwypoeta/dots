@@ -66,8 +66,6 @@
     screencapture.target = "clipboard";
     # custom lock screen message
     loginwindow.LoginwindowText = "hewwo? (˶ᵔ ᵕ ᵔ˶)";
-    # disable the "app downloaded from the internet" prompt
-    LaunchServices.LSQuarantine = false;
 
     # keys with no first-class option
     CustomSystemPreferences = {
@@ -79,10 +77,9 @@
 
     CustomUserPreferences = {
       NSGlobalDomain = {
-        # 1 is orange (-1 graphite, 0 red, 2 yellow, 3 green, 4 blue, 5 purple, 6 pink)
-        AppleAccentColor = 1;
+        AppleAccentColor = 4;
         # liquid glass slider, 0 is clear and 1 is fully tinted
-        NSGlassTintAmount = 1.0;
+        NSGlassTintAmount = 0.0;
       };
 
       "com.apple.finder".ShowRecentTags = false;
