@@ -29,10 +29,10 @@
         "/Applications/Ghostty.app"
         "/System/Applications/Mail.app"
         "/System/Applications/Notes.app"
-        "/Applications/Claude.app"
         "/System/Applications/Music.app"
         "/System/Applications/Messages.app"
         "/Applications/T3 Code (Beta).app"
+        "/Applications/Zed.app"
       ];
       persistent-others = [];
       # hot corners: top left opens Launchpad (11), the rest are off (1)
