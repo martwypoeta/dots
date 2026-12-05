@@ -78,8 +78,6 @@
     CustomUserPreferences = {
       NSGlobalDomain = {
         AppleAccentColor = 4;
-        # liquid glass slider, 0 is clear and 1 is fully tinted
-        NSGlassTintAmount = 0.0;
       };
 
       "com.apple.finder".ShowRecentTags = false;
