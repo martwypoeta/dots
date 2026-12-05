@@ -3,7 +3,6 @@
   inputs,
   ...
 }: {
-  # taps come from flake inputs, so brew only moves when flake.lock does
   nix-homebrew = {
     enable = true;
     # brew from our own brew-src input, the version is the tag it's pinned to in flake.lock
@@ -29,7 +28,6 @@
     enable = true;
     enableFishIntegration = true;
     taps = builtins.attrNames config.nix-homebrew.taps;
-    # also upgrade casks that normally update themselves
     greedyCasks = true;
     onActivation = {
       # uninstalls anything not listed here, app data included
@@ -48,6 +46,8 @@
       "vesktop"
       "zed"
       "zen"
+      "chatgpt"
+      "antigravity"
     ];
 
     brews = [
