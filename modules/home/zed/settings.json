@@ -40,6 +40,13 @@
     "button": false
   },
   "disable_ai": true,
+  "lsp": {
+    "nil": {
+      "binary": {
+        "path": "/run/current-system/sw/bin/nil"
+      }
+    }
+  },
   "terminal": {
     "font_size": 15,
     "blinking": "on",
