@@ -10,11 +10,11 @@
     },
     "claudeAgent": {
       "driver": "claudeAgent",
-      "enabled": true
+      "enabled": false
     },
     "codex": {
       "driver": "codex",
-      "enabled": false
+      "enabled": true
     }
   }
 }
