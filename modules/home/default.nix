@@ -7,7 +7,6 @@
     ./merge-json.nix
     ./shell.nix
     ./t3-code
-    ./vesktop
     ./zed
   ];
 

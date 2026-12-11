@@ -25,12 +25,11 @@
       show-recents = false;
       persistent-apps = [
         "/System/Cryptexes/App/System/Applications/Safari.app"
-        "/Applications/Vesktop.app"
+        "/Applications/Discord.app"
         "/Applications/Ghostty.app"
         "/System/Applications/Mail.app"
         "/System/Applications/Notes.app"
-        "/System/Applications/Music.app"
-        "/System/Applications/Messages.app"
+        "/Applications/Spotify.app"
         "/Applications/T3 Code (Beta).app"
         "/Applications/Zed.app"
       ];
@@ -49,6 +48,7 @@
       FXRemoveOldTrashItems = true;
       # icon view
       FXPreferredViewStyle = "icnv";
+      ShowPathbar = true;
       NewWindowTarget = "Other";
       NewWindowTargetPath = "file://${config.users.users.${config.system.primaryUser}.home}/Downloads/";
     };
@@ -78,8 +78,6 @@
     CustomUserPreferences = {
       NSGlobalDomain = {
         AppleAccentColor = 4;
-        # liquid glass slider, 0 is clear and 1 is fully tinted
-        NSGlassTintAmount = 0.0;
       };
 
       "com.apple.finder".ShowRecentTags = false;
@@ -107,4 +105,5 @@
   system.activationScripts.defaults.text = lib.mkBefore ''
     mkdir -p /Library/Preferences/FeatureFlags/Domain
   '';
+
 }
