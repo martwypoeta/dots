@@ -105,5 +105,4 @@
   system.activationScripts.defaults.text = lib.mkBefore ''
     mkdir -p /Library/Preferences/FeatureFlags/Domain
   '';
-
 }

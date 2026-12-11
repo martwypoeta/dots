@@ -38,7 +38,6 @@
       "zed"
       "zen"
       "chatgpt"
-      "antigravity"
     ];
 
     brews = [
