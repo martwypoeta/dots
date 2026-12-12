@@ -36,7 +36,7 @@
       "t3-code"
       "discord"
       "zed"
-      "zen"
+      "helium-browser"
       "chatgpt"
     ];
 
