@@ -41,7 +41,6 @@
     ];
 
     brews = [
-      "gh"
       "mole"
       "pinentry-mac"
     ];

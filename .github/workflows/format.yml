@@ -1,12 +1,12 @@
-name: Code Style
+name: CI
 
 on:
   push:
   pull_request:
 
 jobs:
-  alejandra:
-    # the flake's formatter is only defined for aarch64-darwin
+  check:
+    # the flake's formatter and darwinConfigurations are defined for aarch64-darwin
     runs-on: macos-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -15,4 +15,14 @@ jobs:
         with:
           extra_nix_config: experimental-features = nix-command flakes
 
-      - run: nix fmt -- --check .
+      - name: Check formatting
+        run: nix fmt -- --check .
+
+      - name: Lint with statix
+        run: nix run nixpkgs#statix -- check .
+
+      - name: Check dead code with deadnix
+        run: nix run nixpkgs#deadnix -- --fail .
+
+      - name: Evaluate darwin configuration
+        run: nix eval .#darwinConfigurations.olek.system.drvPath

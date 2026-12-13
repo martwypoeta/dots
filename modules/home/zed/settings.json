@@ -54,6 +54,12 @@
         "path": "/run/current-system/sw/bin/nil"
       },
       "settings": {
+        "formatting": {
+          "command": [
+            "/run/current-system/sw/bin/alejandra",
+            "--quiet"
+          ]
+        },
         "nix": {
           "flake": {
             "autoArchive": true
