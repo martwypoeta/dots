@@ -40,10 +40,31 @@
     "button": false
   },
   "disable_ai": true,
+  "languages": {
+    "Nix": {
+      "language_servers": [
+        "nil",
+        "!nixd"
+      ]
+    }
+  },
   "lsp": {
     "nil": {
       "binary": {
         "path": "/run/current-system/sw/bin/nil"
+      },
+      "settings": {
+        "formatting": {
+          "command": [
+            "/run/current-system/sw/bin/alejandra",
+            "--quiet"
+          ]
+        },
+        "nix": {
+          "flake": {
+            "autoArchive": true
+          }
+        }
       }
     }
   },

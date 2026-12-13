@@ -4,10 +4,6 @@
   "sidebarAutoSettleAfterDays": null,
   "sidebarAutoSettleOnMerge": false,
   "providerInstances": {
-    "antigravity": {
-      "driver": "antigravity",
-      "enabled": true
-    },
     "claudeAgent": {
       "driver": "claudeAgent",
       "enabled": false

@@ -17,7 +17,7 @@
   - [`homebrew.nix`](modules/darwin/homebrew.nix): casks, brews, App Store apps
 - [`modules/home`](modules/home): the user side, one module per app. Apps with their own config files get a directory, with the files next to its `default.nix`
 
-GUI apps are Homebrew casks, CLI tools come from nixpkgs, never both. Homebrew is handled by [nix-homebrew](https://github.com/zhaofengli/nix-homebrew) with the taps pinned in `flake.lock`.
+GUI apps are Homebrew casks, and CLI tools come from nixpkgs (except a few Homebrew-managed ones in `homebrew.nix`), never both. Homebrew is handled by [nix-homebrew](https://github.com/zhaofengli/nix-homebrew) with the taps pinned in `flake.lock`.
 
 ## Terminal
 

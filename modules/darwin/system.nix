@@ -43,13 +43,17 @@ in {
   home-manager = {
     useGlobalPkgs = true;
     useUserPackages = true;
+    backupFileExtension = "backup";
     users.${user} = import ../home;
   };
 
   nixpkgs.config.allowUnfree = true;
 
   environment.systemPackages = [
+    pkgs.alejandra
     pkgs.fastfetch
+    pkgs.gh
+    pkgs.jq
     # Nix language server (completions, diagnostics) for Zed's nix extension
     pkgs.nil
     pkgs.nodejs_24
