@@ -14,4 +14,7 @@
       checkout.defaultRemote = "origin";
     };
   };
+
+  # gh is updated by nix
+  home.sessionVariables.GH_NO_UPDATE_NOTIFIER = "1";
 }
