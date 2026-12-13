@@ -10,8 +10,10 @@
     ./zed
   ];
 
-  home.stateVersion = "25.11";
-  home.sessionPath = ["$HOME/.local/bin"];
-  # no "last login" line in new terminals
-  home.file.".hushlogin".text = "";
+  home = {
+    stateVersion = "25.11";
+    sessionPath = ["$HOME/.local/bin"];
+    # no "last login" line in new terminals
+    file.".hushlogin".text = "";
+  };
 }
