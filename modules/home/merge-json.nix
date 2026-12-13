@@ -23,7 +23,7 @@ in {
         run mkdir -p "$(dirname "$target")"
         run --quiet tee "$target" <<< "$merged"
       }
-      ${lib.concatLines (lib.mapAttrsToList (target: source: "mergeJson ${lib.escapeShellArg target} ${source}") files)}
+      ${lib.concatLines (lib.mapAttrsToList (target: source: "mergeJson ${lib.escapeShellArg target} ${lib.escapeShellArg source}") files)}
     ''
   );
 }

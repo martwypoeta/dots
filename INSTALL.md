@@ -19,7 +19,7 @@ git clone https://github.com/martwypoeta/dots.git ~/Code/dots
 **3. First switch**
 
 ```bash
-sudo nix --extra-experimental-features "nix-command flakes" run nix-darwin/master#darwin-rebuild -- switch --flake ~/Code/dots#olek
+sudo nix --extra-experimental-features "nix-command flakes" run nix-darwin/nix-darwin-26.05#darwin-rebuild -- switch --flake ~/Code/dots#olek
 ```
 
 Open a new terminal and you're in fish.
