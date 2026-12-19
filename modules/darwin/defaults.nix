@@ -20,7 +20,6 @@
     };
 
     dock = {
-      tilesize = 64;
       magnification = false;
       show-recents = false;
       persistent-apps = [
