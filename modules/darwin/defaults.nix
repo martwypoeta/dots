@@ -6,6 +6,7 @@
   system.defaults = {
     NSGlobalDomain = {
       AppleInterfaceStyle = "Dark";
+      AppleIconAppearanceTheme = "RegularDark";
       AppleWindowTabbingMode = "always";
       "com.apple.trackpad.forceClick" = true;
       NSAutomaticCapitalizationEnabled = false;
@@ -19,7 +20,6 @@
     };
 
     dock = {
-      tilesize = 64;
       magnification = false;
       show-recents = false;
       persistent-apps = [
