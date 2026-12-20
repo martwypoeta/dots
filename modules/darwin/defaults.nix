@@ -29,7 +29,7 @@
         "/System/Applications/Mail.app"
         "/System/Applications/Notes.app"
         "/Applications/Spotify.app"
-        "/Applications/T3 Code (Beta).app"
+        "/Applications/ChatGPT.app"
         "/Applications/Zed.app"
       ];
       persistent-others = [];

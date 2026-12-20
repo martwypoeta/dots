@@ -33,7 +33,6 @@
       "claude"
       "discord"
       "ghostty"
-      "helium-browser"
       "roblox"
       "spotify"
       "t3-code"
