@@ -29,7 +29,7 @@ Open a new terminal and you're in fish.
 Plug in the usb stick, then:
 
 ```bash
-gpg --import /Volumes/USB/martwypoeta-secret.asc
+gpg --import /Volumes/Files/martwypoeta-secret.asc
 gh auth login
 ```
 
