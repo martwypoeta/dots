@@ -6,6 +6,7 @@
     ./git.nix
     ./gpg
     ./merge-json.nix
+    ./opencode.nix
     ./shell.nix
     ./zed
   ];
