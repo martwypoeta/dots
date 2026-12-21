@@ -33,6 +33,7 @@
       "claude"
       "discord"
       "ghostty"
+      "lunar-client"
       "opencode-desktop"
       "roblox"
       "spotify"
