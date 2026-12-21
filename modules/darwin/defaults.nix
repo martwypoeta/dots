@@ -32,6 +32,7 @@
         "/Applications/ChatGPT.app"
         "/Applications/Zed.app"
         "/Applications/Zen.app"
+        "/Applications/OpenCode.app"
       ];
       persistent-others = [];
       # hot corners: top left opens Launchpad (11), the rest are off (1)

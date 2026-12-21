@@ -33,9 +33,9 @@
       "claude"
       "discord"
       "ghostty"
+      "opencode-desktop"
       "roblox"
       "spotify"
-      "t3-code"
       "zed"
       "zen"
     ];
