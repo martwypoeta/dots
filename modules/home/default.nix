@@ -1,6 +1,7 @@
 {
   imports = [
     ./claude-code
+    ./codex.nix
     ./ghostty.nix
     ./git.nix
     ./gpg
