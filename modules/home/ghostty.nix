@@ -5,10 +5,8 @@
     package = null;
     enableFishIntegration = true;
     settings = {
-      window-width = 148;
-      window-height = 40;
       window-padding-balance = true;
-      window-save-state = "never";
+      window-save-state = "always";
       window-position-x = 263;
       window-position-y = 124;
       auto-update = "off";
