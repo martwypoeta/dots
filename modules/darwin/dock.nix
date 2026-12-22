@@ -8,7 +8,7 @@
       "/Applications/Ghostty.app"
       "/System/Applications/Mail.app"
       "/System/Applications/Notes.app"
-      "/Applications/Spotify.app"
+      "/System/Applications/Music.app"
       "/Applications/ChatGPT.app"
       "/Applications/Zed.app"
       "/Applications/Helium.app"

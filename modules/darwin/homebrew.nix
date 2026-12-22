@@ -38,7 +38,6 @@
       "opencode-desktop"
       "roblox"
       "robloxstudio"
-      "spotify"
       "zed"
     ];
 
