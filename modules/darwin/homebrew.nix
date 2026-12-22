@@ -37,6 +37,7 @@
       "lunar-client"
       "opencode-desktop"
       "roblox"
+      "robloxstudio"
       "spotify"
       "zed"
     ];
