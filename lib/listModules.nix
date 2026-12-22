@@ -4,9 +4,9 @@ lib: directory: let
     path = directory + "/${name}";
   in
     if type == "regular" && lib.hasSuffix ".nix" name
-    then {"${lib.removeSuffix ".nix" name}" = path;}
+    then [path]
     else if type == "directory" && builtins.pathExists (path + "/default.nix")
-    then {"${name}" = path + "/default.nix";}
-    else {};
+    then [(path + "/default.nix")]
+    else [];
 in
-  lib.concatMapAttrs module entries
+  lib.concatLists (lib.mapAttrsToList module entries)

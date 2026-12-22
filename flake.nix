@@ -27,20 +27,17 @@
   outputs = inputs @ {
     nixpkgs,
     nix-darwin,
+    home-manager,
+    nix-homebrew,
     ...
-  }: let
-    inherit (nixpkgs) lib;
-    listModules = import ./lib/listModules.nix lib;
-  in {
-    darwinConfigurations.olek = nix-darwin.lib.darwinSystem {
-      specialArgs = {
-        inherit inputs;
-        importModules = directory: lib.attrValues (listModules directory);
-      };
+  }: {
+    darwinConfigurations."olek" = nix-darwin.lib.darwinSystem {
+      system = "aarch64-darwin";
+      specialArgs = {inherit inputs;};
       modules = [
-        ./host.nix
-        inputs.home-manager.darwinModules.home-manager
-        inputs.nix-homebrew.darwinModules.nix-homebrew
+        ./modules/darwin
+        home-manager.darwinModules.home-manager
+        nix-homebrew.darwinModules.nix-homebrew
       ];
     };
 

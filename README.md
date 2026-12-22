@@ -10,7 +10,7 @@
 
 ## Layout
 
-[The Mac profile](host.nix) loads macOS settings through nix-darwin and program settings through Home Manager for `olek`. Modules load automatically. To change the Dock layout, edit [dock.nix](modules/darwin/dock.nix).
+[The Mac profile](modules/darwin/default.nix) loads macOS settings through nix-darwin and program settings through Home Manager for `olek`. Modules load automatically. To change the Dock layout, edit [dock.nix](modules/darwin/dock.nix).
 
 - [flake.nix](flake.nix) connects the inputs and host.
 - [system.nix](modules/darwin/system.nix) sets up the macOS account and Nix.

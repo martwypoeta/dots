@@ -1,7 +1,8 @@
-{importModules, ...}: {
-  imports = importModules ./modules/darwin;
+{lib, ...}: let
+  listModules = import ../../lib/listModules.nix lib;
+in {
+  imports = listModules ./.;
 
-  nixpkgs.hostPlatform = "aarch64-darwin";
   system.stateVersion = 5;
   system.primaryUser = "olek";
 
@@ -10,7 +11,7 @@
     useUserPackages = true;
     backupFileExtension = "backup";
     users.olek = {
-      imports = [./lib/mergeJson.nix] ++ importModules ./modules/programs;
+      imports = [../../lib/mergeJson.nix] ++ listModules ../programs;
       home = {
         stateVersion = "25.11";
         sessionPath = ["$HOME/.local/bin"];
