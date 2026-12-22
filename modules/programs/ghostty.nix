@@ -1,7 +1,6 @@
 {
   programs.ghostty = {
     enable = true;
-    # installed and updated by homebrew
     package = null;
     enableFishIntegration = true;
     settings = {
