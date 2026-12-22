@@ -10,7 +10,7 @@ in {
   options.home.mergeJson = lib.mkOption {
     type = lib.types.attrsOf lib.types.path;
     default = {};
-    description = "JSON merged into files relative to the home directory on every switch. Merged deeply, declared keys win and the rest is kept (lists are replaced).";
+    description = "JSON merged into files relative to the home directory on every switch";
   };
 
   config.home.activation.mergeJson = lib.mkIf (files != {}) (

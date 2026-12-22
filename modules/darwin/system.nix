@@ -36,9 +36,13 @@ in {
     watchIdAuth = true;
   };
 
-  # GUI apps don't inherit the shell env, and the nixpkgs claude-code
-  # wrapper only trusts the API's CA chain when NIX_SSL_CERT_FILE is set
-  launchd.user.envVariables.NIX_SSL_CERT_FILE = "/etc/ssl/certs/ca-certificates.crt";
+  launchd.user.envVariables = {
+    # GUI apps don't inherit the shell env, and the nixpkgs claude-code
+    # wrapper only trusts the API's CA chain when NIX_SSL_CERT_FILE is set
+    NIX_SSL_CERT_FILE = "/etc/ssl/certs/ca-certificates.crt";
+    # OpenCode Desktop is upgraded by Homebrew.
+    OPENCODE_DISABLE_AUTOUPDATE = "1";
+  };
 
   home-manager = {
     useGlobalPkgs = true;

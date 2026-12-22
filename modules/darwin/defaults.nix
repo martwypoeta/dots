@@ -81,6 +81,13 @@
         AppleAccentColor = 4;
       };
 
+      # Homebrew handles upgrades for these desktop apps.
+      "com.anthropic.claudefordesktop".disableAutoUpdates = true;
+      "com.openai.codex" = {
+        SUEnableAutomaticChecks = false;
+        SUAutomaticallyUpdate = false;
+      };
+
       "com.apple.finder".ShowRecentTags = false;
       "com.apple.Music".userWantsPlaybackNotifications = false;
 
