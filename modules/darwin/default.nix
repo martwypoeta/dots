@@ -1,4 +1,8 @@
-{lib, ...}: let
+{
+  inputs,
+  lib,
+  ...
+}: let
   listModules = import ../../lib/listModules.nix lib;
 in {
   imports = listModules ./.;
@@ -9,6 +13,7 @@ in {
   home-manager = {
     useGlobalPkgs = true;
     useUserPackages = true;
+    extraSpecialArgs = {inherit inputs;};
     backupFileExtension = "backup";
     users.olek = {
       imports = [../../lib/mergeJson.nix] ++ listModules ../programs;

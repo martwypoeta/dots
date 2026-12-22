@@ -28,12 +28,8 @@ in {
   programs.fish.enable = true;
   environment.shells = [pkgs.fish];
 
-  # GUI apps don't inherit the shell env, and the nixpkgs claude-code
-  # wrapper only trusts the API's CA chain when NIX_SSL_CERT_FILE is set
-  launchd.user.envVariables = {
-    NIX_SSL_CERT_FILE = "/etc/ssl/certs/ca-certificates.crt";
-    OPENCODE_DISABLE_AUTOUPDATE = "1";
-  };
+  # GUI apps don't inherit the shell env
+  launchd.user.envVariables.OPENCODE_DISABLE_AUTOUPDATE = "1";
 
   nixpkgs.config.allowUnfree = true;
 }

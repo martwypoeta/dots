@@ -1,4 +1,7 @@
 {
+  "env": {
+    "FORCE_AUTOUPDATE_PLUGINS": "1"
+  },
   "enabledPlugins": {
     "design@synced": false
   }
