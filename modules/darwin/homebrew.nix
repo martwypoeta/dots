@@ -29,11 +29,16 @@
     };
 
     casks = [
+      "chatgpt"
+      "claude"
       "discord"
+      "ghostty"
+      "helium-browser"
       "lunar-client"
+      "opencode-desktop"
       "roblox"
       "spotify"
-      "zen"
+      "zed"
     ];
 
     brews = [

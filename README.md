@@ -10,10 +10,10 @@
 
 ## Layout
 
-[The Mac profile](host.nix) lists the features enabled for `#olek`. To change the Dock layout, edit [dock.nix](modules/darwin/dock.nix). To stop managing the Dock, remove `dock.enable = true;` from the profile. macOS can retain preferences written by earlier builds.
+[The Mac profile](host.nix) loads macOS settings through nix-darwin and program settings through Home Manager for `olek`. Modules load automatically. To change the Dock layout, edit [dock.nix](modules/darwin/dock.nix).
 
 - [flake.nix](flake.nix) connects the inputs and host.
-- [system.nix](modules/darwin/system.nix) sets up Home Manager, the macOS account and Nix.
+- [system.nix](modules/darwin/system.nix) sets up the macOS account and Nix.
 - [modules/darwin](modules/darwin) manages macOS preferences, fonts, packages and [Homebrew](modules/darwin/homebrew.nix).
 - [modules/programs](modules/programs) pairs each app with its settings.
 - [lib](lib) contains module discovery and [writable JSON merging](lib/mergeJson.nix).
@@ -21,11 +21,9 @@
 
 ## Adding a program
 
-For a GUI app with no managed settings, add its cask to [homebrew.nix](modules/darwin/homebrew.nix). For an app with settings, follow these steps.
-
-1. Follow [Ghostty](modules/programs/ghostty.nix). Create `modules/programs/name.nix` or `modules/programs/name/default.nix` with its supporting files.
-2. Declare `options.olek.programs.name.enable` with `lib.mkEnableOption`. Put the Homebrew cask and any Home Manager settings under the same `lib.mkIf`.
-3. Set `name.enable = true;` under `olek.programs` in [the host](host.nix). Add new files to Git so the flake sees them. [Module discovery](lib/listModules.nix) loads each registered directory one level deep.
+1. Add GUI casks to [homebrew.nix](modules/darwin/homebrew.nix).
+2. For user settings, create `modules/programs/name.nix` or `modules/programs/name/default.nix` with its supporting files. Use native Home Manager options as in [Ghostty](modules/programs/ghostty.nix).
+3. Add new files to Git so the flake sees them. [Module discovery](lib/listModules.nix) loads each registered directory one level deep.
 4. Review the resulting cask list before switching.
 
 ```bash
@@ -73,7 +71,7 @@ Setting up a fresh mac is four steps, see [INSTALL.md](INSTALL.md).
 > In-app updaters are off wherever possible. Updates go through the flake, so nixpkgs, formulae and casks all bump together on the next rebuild.
 
 > [!WARNING]
-> Homebrew cleanup uses `zap`. Disabling an app module removes its cask from the generated Brewfile. The next switch can uninstall the app and delete its data. Declare apps in the repo before rebuilding.
+> Homebrew cleanup uses `zap`. Removing a cask from `homebrew.nix` can uninstall the app and delete its data on the next switch. Declare apps in the repo before rebuilding.
 
 ## License
 

@@ -36,7 +36,6 @@
       specialArgs = {
         inherit inputs;
         importModules = directory: lib.attrValues (listModules directory);
-        user = "olek";
       };
       modules = [
         ./host.nix
