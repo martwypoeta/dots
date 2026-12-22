@@ -11,7 +11,7 @@
     home-manager.users.${user}.programs.ghostty = {
       enable = true;
       package = null;
-      enableFishIntegration = config.olek.programs.terminal.fish.enable;
+      enableFishIntegration = config.olek.programs.fish.enable;
       settings = {
         background-blur = "macos-glass-regular";
         background-opacity = 0.7;

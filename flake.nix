@@ -35,13 +35,11 @@
     darwinConfigurations.olek = nix-darwin.lib.darwinSystem {
       specialArgs = {
         inherit inputs;
-        user = "olek";
         importModules = directory: lib.attrValues (listModules directory);
+        user = "olek";
       };
       modules = [
-        ./hosts/common/base.nix
-        ./hosts/common/darwin.nix
-        ./hosts/olek
+        ./host.nix
         inputs.home-manager.darwinModules.home-manager
         inputs.nix-homebrew.darwinModules.nix-homebrew
       ];

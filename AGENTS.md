@@ -4,12 +4,12 @@ Conventions for editing this macOS `nix-darwin` + `home-manager` repository.
 
 ## Layout
 - `flake.nix`: inputs and wiring only.
-- `hosts/olek/default.nix` selects features. Keep shared settings in `hosts/common/`.
+- `host.nix` selects features. Keep account and Home Manager setup in `modules/darwin/system.nix`.
 - `modules/darwin/` holds macOS features under `olek.darwin` and the Homebrew infrastructure.
-- `modules/programs/` holds app modules under `olek.programs`. Shell tools go in `terminal/` under `olek.programs.terminal`.
+- `modules/programs/` holds app modules under `olek.programs`.
 - Declare feature switches with `lib.mkEnableOption` and guard the entire feature with `lib.mkIf`. Keep installation and configuration together.
-- `lib/listModules.nix` discovers direct Nix files and directories with a `default.nix`. Keep extra files beside that entry point. Register new module categories in a common profile.
-- `modules/home/` holds Home Manager helpers. Keep shared agent instructions in `shared/global-instructions.md`.
+- `lib/listModules.nix` discovers direct Nix files and directories with a `default.nix`. Keep extra files beside that entry point. Register new module categories in `host.nix`.
+- `lib/mergeJson.nix` handles writable Home Manager JSON files. Keep shared agent instructions in `assets/global-instructions.md`.
 
 ## Packages
 - List install-only GUI apps in `modules/darwin/homebrew.nix`. Declare casks for configured apps in their program modules.

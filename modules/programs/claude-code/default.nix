@@ -12,7 +12,7 @@
     home-manager.users.${user} = {
       programs.claude-code = {
         enable = true;
-        context = ../../../shared/global-instructions.md;
+        context = ../../../assets/global-instructions.md;
       };
 
       home.mergeJson.".claude.json" = ./config.json;

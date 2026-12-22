@@ -4,9 +4,9 @@
   user,
   ...
 }: {
-  options.olek.programs.terminal.fish.enable = lib.mkEnableOption "fish shell preferences";
+  options.olek.programs.fish.enable = lib.mkEnableOption "fish shell preferences";
 
-  config = lib.mkIf config.olek.programs.terminal.fish.enable {
+  config = lib.mkIf config.olek.programs.fish.enable {
     home-manager.users.${user}.programs.fish = {
       enable = true;
       interactiveShellInit = lib.mkBefore ''

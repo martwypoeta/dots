@@ -6,18 +6,18 @@
 
 **Terminal:** [Ghostty](https://ghostty.org/) ([config](modules/programs/ghostty.nix))
 
-**Shell:** [fish](https://fishshell.com/) ([config](modules/programs/terminal/fish.nix))
+**Shell:** [fish](https://fishshell.com/) ([config](modules/programs/fish.nix))
 
 ## Layout
 
-[The Mac profile](hosts/olek/default.nix) lists the features enabled for `#olek`. To change the Dock layout, edit [dock.nix](modules/darwin/dock.nix). To stop managing the Dock, remove `dock.enable = true;` from the profile. macOS can retain preferences written by earlier builds.
+[The Mac profile](host.nix) lists the features enabled for `#olek`. To change the Dock layout, edit [dock.nix](modules/darwin/dock.nix). To stop managing the Dock, remove `dock.enable = true;` from the profile. macOS can retain preferences written by earlier builds.
 
-- [flake.nix](flake.nix) connects the inputs, common profiles and host.
-- [hosts/common](hosts/common) sets up Home Manager, the macOS account and Nix.
+- [flake.nix](flake.nix) connects the inputs and host.
+- [system.nix](modules/darwin/system.nix) sets up Home Manager, the macOS account and Nix.
 - [modules/darwin](modules/darwin) manages macOS preferences, fonts, packages and [Homebrew](modules/darwin/homebrew.nix).
-- [modules/programs](modules/programs) pairs each app with its settings. [Terminal modules](modules/programs/terminal) cover fish, Starship and zoxide.
-- [modules/home](modules/home) provides Home Manager helpers such as [writable JSON merging](modules/home/merge-json.nix).
-- [Shared instructions](shared/global-instructions.md) apply to Claude Code, Codex and OpenCode.
+- [modules/programs](modules/programs) pairs each app with its settings.
+- [lib](lib) contains module discovery and [writable JSON merging](lib/mergeJson.nix).
+- [Shared instructions](assets/global-instructions.md) apply to Claude Code, Codex and OpenCode.
 
 ## Adding a program
 
@@ -25,7 +25,7 @@ For a GUI app with no managed settings, add its cask to [homebrew.nix](modules/d
 
 1. Follow [Ghostty](modules/programs/ghostty.nix). Create `modules/programs/name.nix` or `modules/programs/name/default.nix` with its supporting files.
 2. Declare `options.olek.programs.name.enable` with `lib.mkEnableOption`. Put the Homebrew cask and any Home Manager settings under the same `lib.mkIf`.
-3. Set `name.enable = true;` under `olek.programs` in [the host](hosts/olek/default.nix). Add new files to Git so the flake sees them. [Module discovery](lib/listModules.nix) loads each registered directory one level deep.
+3. Set `name.enable = true;` under `olek.programs` in [the host](host.nix). Add new files to Git so the flake sees them. [Module discovery](lib/listModules.nix) loads each registered directory one level deep.
 4. Review the resulting cask list before switching.
 
 ```bash
@@ -37,7 +37,7 @@ GUI apps are Homebrew casks, and CLI tools come from nixpkgs (except a few Homeb
 ## Terminal
 
 - [Ghostty](https://ghostty.org/) ([config](modules/programs/ghostty.nix))
-- [fish](https://fishshell.com/) ([config](modules/programs/terminal/fish.nix))
+- [fish](https://fishshell.com/) ([config](modules/programs/fish.nix))
 - [Starship](https://starship.rs/), no nerd font needed
 - [zoxide](https://github.com/ajeetdsouza/zoxide), `cd` is aliased to `z`
 - [fastfetch](https://github.com/fastfetch-cli/fastfetch)
@@ -81,7 +81,7 @@ The config is [MIT](LICENSE), except for the font below.
 
 ### Font license
 
-[`InputMono-Regular.ttf`](modules/darwin/fonts/InputMono-Regular.ttf) is [Input](https://input.djr.com/) by David Jonathan Ross and The Font Bureau. I downloaded it from their website for personal use. It is **not** covered by the MIT license and it is not free for commercial use. If you want to use it, get your own copy and read their [license](https://input.djr.com/license) first.
+[`InputMono-Regular.ttf`](assets/fonts/InputMono-Regular.ttf) is [Input](https://input.djr.com/) by David Jonathan Ross and The Font Bureau. I downloaded it from their website for personal use. It is **not** covered by the MIT license and it is not free for commercial use. If you want to use it, get your own copy and read their [license](https://input.djr.com/license) first.
 
 ## Disclaimer
 
