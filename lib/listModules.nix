@@ -1,12 +1,13 @@
 lib: directory: let
-  entries = removeAttrs (builtins.readDir directory) ["default.nix"];
-  module = name: type: let
-    path = directory + "/${name}";
-  in
-    if type == "regular" && lib.hasSuffix ".nix" name
-    then [path]
-    else if type == "directory" && builtins.pathExists (path + "/default.nix")
-    then [(path + "/default.nix")]
-    else [];
+  path = name: directory + "/${name}";
+  isModule = name: type:
+    name
+    != "default.nix"
+    && (
+      type
+      == "regular"
+      && lib.hasSuffix ".nix" name
+      || type == "directory" && builtins.pathExists (path name + "/default.nix")
+    );
 in
-  lib.concatLists (lib.mapAttrsToList module entries)
+  map path (builtins.attrNames (lib.filterAttrs isModule (builtins.readDir directory)))

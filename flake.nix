@@ -15,9 +15,7 @@
       url = "github:sadjow/claude-code-nix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    nix-homebrew = {
-      url = "github:zhaofengli/nix-homebrew";
-    };
+    nix-homebrew.url = "github:zhaofengli/nix-homebrew";
     homebrew-core = {
       url = "github:homebrew/homebrew-core";
       flake = false;
@@ -34,9 +32,11 @@
     home-manager,
     nix-homebrew,
     ...
-  }: {
+  }: let
+    system = "aarch64-darwin";
+  in {
     darwinConfigurations."olek" = nix-darwin.lib.darwinSystem {
-      system = "aarch64-darwin";
+      inherit system;
       specialArgs = {inherit inputs;};
       modules = [
         ./modules/darwin
@@ -45,6 +45,6 @@
       ];
     };
 
-    formatter.aarch64-darwin = nixpkgs.legacyPackages.aarch64-darwin.alejandra;
+    formatter.${system} = nixpkgs.legacyPackages.${system}.alejandra;
   };
 }

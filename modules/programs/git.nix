@@ -14,10 +14,8 @@
     };
   };
 
-  # small fix for .gitconfig permissions
+  # without ~/.gitconfig, `git config --global` tries to write the read-only file from home-manager
   home.activation.ensureGitconfig = lib.hm.dag.entryAfter ["linkGeneration"] ''
-    if [[ ! -e "$HOME/.gitconfig" ]]; then
-      $DRY_RUN_CMD touch "$HOME/.gitconfig"
-    fi
+    [[ -e "$HOME/.gitconfig" ]] || run touch "$HOME/.gitconfig"
   '';
 }

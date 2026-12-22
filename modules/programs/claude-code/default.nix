@@ -9,6 +9,8 @@
     context = ../../../assets/global-instructions.md;
   };
 
-  home.mergeJson.".claude.json" = ./config.json;
-  home.mergeJson.".claude/settings.json" = ./settings.json;
+  home.mergeJson = {
+    ".claude.json" = ./config.json;
+    ".claude/settings.json" = ./settings.json;
+  };
 }

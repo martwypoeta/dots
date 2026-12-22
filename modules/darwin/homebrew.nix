@@ -24,8 +24,7 @@
       cleanup = "zap";
       upgrade = true;
       # skip Mac App Store apps on switch (update via App Store instead)
-      extraEnv.HOMEBREW_BUNDLE_MAS_SKIP =
-        builtins.concatStringsSep " " (map toString (builtins.attrValues config.homebrew.masApps));
+      extraEnv.HOMEBREW_BUNDLE_MAS_SKIP = toString (builtins.attrValues config.homebrew.masApps);
     };
 
     casks = [
