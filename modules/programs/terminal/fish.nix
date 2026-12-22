@@ -1,8 +1,15 @@
 {
-  programs = {
-    fish = {
+  config,
+  lib,
+  user,
+  ...
+}: {
+  options.olek.programs.terminal.fish.enable = lib.mkEnableOption "fish shell preferences";
+
+  config = lib.mkIf config.olek.programs.terminal.fish.enable {
+    home-manager.users.${user}.programs.fish = {
       enable = true;
-      interactiveShellInit = ''
+      interactiveShellInit = lib.mkBefore ''
         set -g fish_greeting
         # hide starship warnings like command timeouts, keep errors
         set -gx STARSHIP_LOG error
@@ -13,18 +20,5 @@
         nix-gc = "sudo nix-collect-garbage -d";
       };
     };
-
-    starship = {
-      enable = true;
-      enableFishIntegration = true;
-      presets = ["no-nerd-font"];
-    };
-
-    zoxide = {
-      enable = true;
-      enableFishIntegration = true;
-    };
   };
-
-  home.shellAliases.cd = "z";
 }
