@@ -11,8 +11,7 @@
       "/System/Applications/Music.app"
       "/Applications/ChatGPT.app"
       "/Applications/Zed.app"
-      "/Applications/Helium.app"
-      "/Applications/OpenCode.app"
+      "/Applications/Claude.app"
     ];
     persistent-others = [];
     # hot corners: top left opens Launchpad (11), the rest are off (1)
