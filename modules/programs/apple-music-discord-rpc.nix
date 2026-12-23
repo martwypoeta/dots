@@ -7,7 +7,7 @@
   # The RPC stores its SQLite cache in the working directory
   start = pkgs.writeShellScript "apple-music-discord-rpc" ''
     set -eu
-    cache="$HOME/Library/Caches/apple-music-discord-rpc"
+    cache="$HOME/Library/Application Support/apple-music-discord-rpc"
     /bin/mkdir -p "$cache"
     cd "$cache"
     exec ${pkgs.nodejs_24}/bin/node ${inputs.apple-music-discord-rpc}/music-rpc.ts
