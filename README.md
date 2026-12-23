@@ -32,6 +32,14 @@ nix eval --json .#darwinConfigurations.olek.config.homebrew.casks --apply 'map (
 
 GUI apps are Homebrew casks, and CLI tools come from nixpkgs (except a few Homebrew-managed ones in `homebrew.nix`), never both. Homebrew is handled by [nix-homebrew](https://github.com/zhaofengli/nix-homebrew) with the taps pinned in `flake.lock`.
 
+## Apple Music on Discord
+
+I use [Apple Music Discord RPC](https://github.com/martwypoeta/apple-music-discord-rpc) to show what I’m listening to on my Discord profile, including the artist, album artwork and playback progress!
+
+[Home Manager](modules/programs/apple-music-discord-rpc.nix) runs it at login as a per-user launchd agent using the same Node.js 24 installed for development. [flake.lock](flake.lock) pins the source directly from GitHub.
+
+To share playback, open the Discord desktop app, enable activity sharing and play a song in Music. Allow access to Music if macOS asks for Automation permission.
+
 ## Terminal
 
 - [Ghostty](https://ghostty.org/) ([config](modules/programs/ghostty.nix))

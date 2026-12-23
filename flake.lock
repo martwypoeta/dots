@@ -1,5 +1,21 @@
 {
   "nodes": {
+    "apple-music-discord-rpc": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1798046159,
+        "narHash": "sha256-Iyoq0ztWT+LaRqQRJuw3ZzgvpNk52sUOuBWbuxugSm8=",
+        "owner": "martwypoeta",
+        "repo": "apple-music-discord-rpc",
+        "rev": "4b5d24c7c908c426415c29c2a83b8db266f79abc",
+        "type": "github"
+      },
+      "original": {
+        "owner": "martwypoeta",
+        "repo": "apple-music-discord-rpc",
+        "type": "github"
+      }
+    },
     "brew-src": {
       "flake": false,
       "locked": {
@@ -25,11 +41,11 @@
         "systems": "systems"
       },
       "locked": {
-        "lastModified": 1797966096,
-        "narHash": "sha256-tWLTH0fuY9nr9xt6kbqbJrxyyqAsRXT6e/xMRB7pBCs=",
+        "lastModified": 1797998509,
+        "narHash": "sha256-wI35Ogn2T+QDwIQ96Gx02GfbLqFeN/ZjeOp/JfpOsNw=",
         "owner": "sadjow",
         "repo": "claude-code-nix",
-        "rev": "a9a36353ae50b2dc443e995839cfa246fd927c29",
+        "rev": "d6b67cc7cf8899ff0a5ef344b2973f84d621cf40",
         "type": "github"
       },
       "original": {
@@ -61,11 +77,11 @@
     "homebrew-cask": {
       "flake": false,
       "locked": {
-        "lastModified": 1797952758,
-        "narHash": "sha256-PTOfVNG87blbDKJnqQaWKWCfbGJU5jerGje0XXxIGCQ=",
+        "lastModified": 1798043954,
+        "narHash": "sha256-djiwQgXUtki67uiGQ0U69pVwTxf7Mq6t32pyumh+L50=",
         "owner": "homebrew",
         "repo": "homebrew-cask",
-        "rev": "dcb1459d3a88da394dca2ff1827060f3ffbc83e0",
+        "rev": "d7fb02a9e5e4c03465dc7b99fa6314f8a2602f45",
         "type": "github"
       },
       "original": {
@@ -77,11 +93,11 @@
     "homebrew-core": {
       "flake": false,
       "locked": {
-        "lastModified": 1797955562,
-        "narHash": "sha256-1IyfoavfaQzCpJ7n1cbZnmyZx14acvJz6Bx5AUWEe/c=",
+        "lastModified": 1798042953,
+        "narHash": "sha256-iS0CFChGPquzISIIvQ1PNptGNtRClca2CrivoS6TyCU=",
         "owner": "homebrew",
         "repo": "homebrew-core",
-        "rev": "2de1781ae813b0c7e821555c4a8c3d3064ab4f6e",
+        "rev": "9a20ae9949a1a0470b1c9c8a95b14acbdda959a1",
         "type": "github"
       },
       "original": {
@@ -146,6 +162,7 @@
     },
     "root": {
       "inputs": {
+        "apple-music-discord-rpc": "apple-music-discord-rpc",
         "claude-code-nix": "claude-code-nix",
         "home-manager": "home-manager",
         "homebrew-cask": "homebrew-cask",
