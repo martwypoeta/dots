@@ -6,7 +6,7 @@
       AppleWindowTabbingMode = "always";
     };
     CustomUserPreferences.NSGlobalDomain = {
-      AppleAccentColor = 5; # Purple
+      AppleAccentColor = -2; # Multicolour
       NSGlassTintAmount = 0.0; # Fully clear Liquid Glass
     };
   };
