@@ -2,7 +2,7 @@
 
 **OS:** macOS 27, managed with [nix-darwin](https://github.com/nix-darwin/nix-darwin) and [home-manager](https://github.com/nix-community/home-manager)
 
-**Editor:** [Zed](#editor)
+**Code editor:** [Zed](#editor)
 
 **Terminal:** [Ghostty](https://ghostty.org/) ([config](modules/programs/ghostty.nix))
 
@@ -10,7 +10,7 @@
 
 ## Layout
 
-[The Mac profile](modules/darwin/default.nix) loads macOS settings through nix-darwin and program settings through Home Manager for `olek`. Modules load automatically. To change the Dock layout, edit [dock.nix](modules/darwin/dock.nix).
+[The Mac profile](modules/darwin/default.nix) loads macOS settings through nix-darwin and program settings through Home Manager for `olek`. Modules load automatically.
 
 - [flake.nix](flake.nix) connects the inputs and host.
 - [user.nix](modules/darwin/user.nix) sets up the macOS account and login shell, [nix.nix](modules/darwin/nix.nix) configures Nix.
@@ -18,19 +18,6 @@
 - [modules/programs](modules/programs) pairs each app with its settings.
 - [lib](lib) contains module discovery and [writable JSON merging](lib/mergeJson.nix).
 - [Shared instructions](assets/global-instructions.md) apply to Claude Code, Codex and OpenCode.
-
-## Adding a program
-
-1. Add GUI casks to [homebrew.nix](modules/darwin/homebrew.nix).
-2. For user settings, create `modules/programs/name.nix` or `modules/programs/name/default.nix` with its supporting files. Use native Home Manager options as in [Ghostty](modules/programs/ghostty.nix).
-3. Add new files to Git so the flake sees them. [Module discovery](lib/listModules.nix) loads each registered directory one level deep.
-4. Review the resulting cask list before switching.
-
-```bash
-nix eval --json .#darwinConfigurations.olek.config.homebrew.casks --apply 'map (c: c.name)'
-```
-
-GUI apps are Homebrew casks, and CLI tools come from nixpkgs (except a few Homebrew-managed ones in `homebrew.nix`), never both. Homebrew is handled by [nix-homebrew](https://github.com/zhaofengli/nix-homebrew) with the taps pinned in `flake.lock`.
 
 ## Apple Music on Discord
 
@@ -60,10 +47,6 @@ To share playback, open the Discord desktop app, enable activity sharing and pla
 - Font: Input Mono (see [Font license](#font-license))
 - Extensions: `nix`, `astro`, `vue`
 
-## Installing
-
-Setting up a fresh mac is four steps, see [INSTALL.md](INSTALL.md).
-
 ## Daily use
 
 | what | command |
@@ -74,12 +57,6 @@ Setting up a fresh mac is four steps, see [INSTALL.md](INSTALL.md).
 | clean up | `sudo nix-collect-garbage -d` |
 
 `nix fmt .` runs [alejandra](https://github.com/kamadorueda/alejandra), the formatter set in the flake, over every `.nix` file.
-
-> [!NOTE]
-> In-app updaters are off wherever possible. Updates go through the flake, so nixpkgs, formulae and casks all bump together on the next rebuild.
-
-> [!WARNING]
-> Homebrew cleanup uses `zap`. Removing a cask from `homebrew.nix` can uninstall the app and delete its data on the next switch. Declare apps in the repo before rebuilding.
 
 ## License
 
