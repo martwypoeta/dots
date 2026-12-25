@@ -23,8 +23,8 @@
       # uninstalls anything not listed here, app data included
       cleanup = "zap";
       upgrade = true;
-      # skip Mac App Store apps on switch (update via App Store instead)
-      extraEnv.HOMEBREW_BUNDLE_MAS_SKIP = toString (builtins.attrValues config.homebrew.masApps);
+      # Manage Xcode on switch and leave other apps to the App Store.
+      extraEnv.HOMEBREW_BUNDLE_MAS_SKIP = toString (builtins.attrValues (removeAttrs config.homebrew.masApps ["Xcode"]));
     };
 
     casks = [
@@ -48,6 +48,7 @@
     masApps = {
       Termius = 1176074088;
       "uBlock Origin Lite" = 6745342698;
+      Xcode = 497799835;
     };
   };
 }
