@@ -1,11 +1,5 @@
 {lib, ...}: {
-  # Install before Homebrew, which checks the Xcode license even during cleanup
-  programs.mas = {
-    enable = true;
-    update = false;
-    packages.Xcode = 497799835;
-  };
-
+  # Homebrew checks the Xcode license even during cleanup
   system.activationScripts.homebrew.text = lib.mkBefore ''
     xcode=/Applications/Xcode.app/Contents/Developer
     if [ -d "$xcode" ]; then

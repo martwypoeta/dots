@@ -22,8 +22,6 @@
     onActivation = {
       cleanup = "zap";
       upgrade = true;
-      # Leave updates to the App Store
-      extraEnv.HOMEBREW_BUNDLE_MAS_SKIP = toString (builtins.attrValues config.homebrew.masApps);
     };
 
     casks = [
@@ -44,10 +42,5 @@
       "mole"
       "pinentry-mac"
     ];
-
-    masApps = {
-      Termius = 1176074088;
-      "uBlock Origin Lite" = 6745342698;
-    };
   };
 }
