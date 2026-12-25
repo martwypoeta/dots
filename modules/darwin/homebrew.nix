@@ -36,6 +36,7 @@
       "opencode-desktop"
       "roblox"
       "robloxstudio"
+      "tinycast"
       "zed"
     ];
 
