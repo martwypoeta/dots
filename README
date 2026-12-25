@@ -1,11 +1,11 @@
-# my macOS + nix-darwin config
-
-Inspired by [diced/dotfiles](https://github.com/diced/dotfiles).
+my macOS + nix-darwin config
 
 Requires Nix <https://nixos.org>. I use nix-darwin for macOS settings
 and Home Manager for my shell, terminal and editor.
 
-## My stack
+Inspired by diced/dotfiles <https://github.com/diced/dotfiles>
+
+My stack
 
 - nix-darwin    <https://github.com/nix-darwin/nix-darwin>
 - Home Manager  <https://github.com/nix-community/home-manager>
@@ -16,4 +16,4 @@ and Home Manager for my shell, terminal and editor.
 - zoxide        <https://github.com/ajeetdsouza/zoxide>
 - Zed           <https://zed.dev>
 
-[Input Mono](https://input.djr.com/license) has its own license and is excluded from the [MIT license](LICENSE).
+Input Mono has its own license <https://input.djr.com/license>
