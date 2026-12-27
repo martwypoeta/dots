@@ -3,11 +3,11 @@
     "apple-music-discord-rpc": {
       "flake": false,
       "locked": {
-        "lastModified": 1798049560,
-        "narHash": "sha256-lMh8bKWIm7f/KCWJHA7z6u+B6a8Oowh8k/BJakhLQlQ=",
+        "lastModified": 1798375813,
+        "narHash": "sha256-ssdxrP7tTyBFkK/1dCGwrgI52Ly6aOWsc8i8jU2RdNU=",
         "owner": "martwypoeta",
         "repo": "apple-music-discord-rpc",
-        "rev": "be2944f732a849a6ec452b4dc6803e5fb0d32125",
+        "rev": "5cb0c845545cbb6394775e4243cc495eb9ef79a2",
         "type": "github"
       },
       "original": {
@@ -38,14 +38,15 @@
         "nixpkgs": [
           "nixpkgs"
         ],
+        "nixpkgs-darwin": "nixpkgs-darwin",
         "systems": "systems"
       },
       "locked": {
-        "lastModified": 1798133110,
-        "narHash": "sha256-qrPO6CJqIOCipTU0kNxZoFE9YNwmC+EI1GQHPbYUCCQ=",
+        "lastModified": 1798285335,
+        "narHash": "sha256-sYEvGaoYXOkIWXI56mvU9YxWVBmesPka77itgmaxVgI=",
         "owner": "sadjow",
         "repo": "claude-code-nix",
-        "rev": "72d81fd7fd858478ac46857caa01696ffc5c88d7",
+        "rev": "5b23ed7550e2d6bcb9eeac9d982f8a31a76b715c",
         "type": "github"
       },
       "original": {
@@ -61,11 +62,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798081427,
-        "narHash": "sha256-jG8yArUAT/y+3AZhlIkb5jQvKiLwk5zS7Osvq5U5FvY=",
+        "lastModified": 1798366254,
+        "narHash": "sha256-ch9pyThdDWHOs9VjXe6V+c+N6cGraKo5vWpSzxM32To=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "46141248e1f027240150fe3c140c25ec66523efa",
+        "rev": "e05b268846553278ff4a10ab21686c80ccd9547a",
         "type": "github"
       },
       "original": {
@@ -77,11 +78,11 @@
     "homebrew-cask": {
       "flake": false,
       "locked": {
-        "lastModified": 1798213395,
-        "narHash": "sha256-Vy9mYv7bSCtj32cr/Ip/oVsS554jBq2/ij3GOA6zElw=",
+        "lastModified": 1798370541,
+        "narHash": "sha256-VxaOsZ60yjuzE4fIVTCJfbjnNFG0F3juNkflD7PjiJs=",
         "owner": "homebrew",
         "repo": "homebrew-cask",
-        "rev": "2af9bc07f4bd3c7f1f8b2502705a3cd552108387",
+        "rev": "32a644d09008bc5bf857091a9cee81c4520d2262",
         "type": "github"
       },
       "original": {
@@ -93,11 +94,11 @@
     "homebrew-core": {
       "flake": false,
       "locked": {
-        "lastModified": 1798209880,
-        "narHash": "sha256-sLnkKHmvYqYtATiTFaW+KOizs0uJryWz7UP1MLkRqbQ=",
+        "lastModified": 1798375858,
+        "narHash": "sha256-8ESihgu37YrwkVdpJMA2VBdSDsB7YTCeMWkoRH/nmhU=",
         "owner": "homebrew",
         "repo": "homebrew-core",
-        "rev": "3015bc2e6edeeb422ecf2da397eb1fc2145fa876",
+        "rev": "706fa69cfa5d6038882a8a69f113b885a28b2946",
         "type": "github"
       },
       "original": {
@@ -146,16 +147,32 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1798117420,
-        "narHash": "sha256-3JbMOm22c9+edqJPdHHyrNy2zn7h1H2W5NJuYBT8C/M=",
+        "lastModified": 1798263493,
+        "narHash": "sha256-Xzd94Vb2UCVgPn2bCJ3LAsga+oRiIb8/d8sUdNqcZNY=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "c6886d43ba48ee635b6fdd0959ce725b4d72efd2",
+        "rev": "dc6ea0273c338051f4e9a3cbfc6f6525e1a04aa0",
         "type": "github"
       },
       "original": {
         "owner": "NixOS",
         "ref": "nixpkgs-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs-darwin": {
+      "locked": {
+        "lastModified": 1797947480,
+        "narHash": "sha256-69EC7TVVxw7qiewRNcHB+alapnM32C/CPWJJsv3GmgM=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "259ae4a2cbbd8d2a49f6111f56912a95e7159438",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixpkgs-26.05-darwin",
         "repo": "nixpkgs",
         "type": "github"
       }

@@ -7,9 +7,7 @@
       "/Applications/Discord.app"
       "/Applications/Ghostty.app"
       "/System/Applications/Mail.app"
-      "/System/Applications/Notes.app"
       "/System/Applications/Music.app"
-      "/Applications/ChatGPT.app"
       "/Applications/Zed.app"
       "/Applications/Claude.app"
     ];

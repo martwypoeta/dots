@@ -28,6 +28,7 @@
       "chatgpt"
       "claude"
       "discord"
+      "figma"
       "ghostty"
       "helium-browser"
       "lunar-client"
