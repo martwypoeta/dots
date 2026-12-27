@@ -1,6 +1,6 @@
 {
   programs.desktoppr = {
     enable = true;
-    settings.picture = "${../../assets/wallpapers/forest.jpg}";
+    settings.picture = "${../../assets/wallpapers/golden-gate.heic}";
   };
 }
