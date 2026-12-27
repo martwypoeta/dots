@@ -5,7 +5,7 @@
     persistent-apps = [
       "/System/Cryptexes/App/System/Applications/Safari.app"
       "/Applications/Discord.app"
-      "/Applications/Ghostty.app"
+      "/System/Applications/Utilities/Terminal.app"
       "/System/Applications/Mail.app"
       "/System/Applications/Music.app"
       "/Applications/Zed.app"
