@@ -2,7 +2,8 @@
   programs.git = {
     enable = true;
     package = null;
-    signing.signByDefault = true;
+    # off until the GPG secret key is restored on this Mac
+    signing.signByDefault = false;
 
     settings = {
       user.name = "martwypoeta";
