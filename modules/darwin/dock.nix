@@ -3,13 +3,14 @@
     magnification = false;
     show-recents = false;
     persistent-apps = [
-      "/System/Cryptexes/App/System/Applications/Safari.app"
+      "/Applications/Zen.app"
       "/Applications/Discord.app"
       "/System/Applications/Utilities/Terminal.app"
       "/System/Applications/Mail.app"
-      "/System/Applications/Music.app"
+      "/Applications/Spotify.app"
       "/Applications/Zed.app"
       "/Applications/Claude.app"
+      "/Applications/ChatGPT.app"
     ];
     persistent-others = [];
     # hot corners: top left opens Launchpad (11), the rest are off (1)

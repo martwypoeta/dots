@@ -29,12 +29,13 @@
       "claude"
       "discord"
       "figma"
-      "zen"
       "lunar-client"
       "opencode-desktop"
       "roblox"
       "robloxstudio"
+      "spotify"
       "zed"
+      "zen"
     ];
 
     brews = [
