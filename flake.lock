@@ -1,21 +1,5 @@
 {
   "nodes": {
-    "apple-music-discord-rpc": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1798375813,
-        "narHash": "sha256-ssdxrP7tTyBFkK/1dCGwrgI52Ly6aOWsc8i8jU2RdNU=",
-        "owner": "martwypoeta",
-        "repo": "apple-music-discord-rpc",
-        "rev": "5cb0c845545cbb6394775e4243cc495eb9ef79a2",
-        "type": "github"
-      },
-      "original": {
-        "owner": "martwypoeta",
-        "repo": "apple-music-discord-rpc",
-        "type": "github"
-      }
-    },
     "brew-src": {
       "flake": false,
       "locked": {
@@ -179,7 +163,6 @@
     },
     "root": {
       "inputs": {
-        "apple-music-discord-rpc": "apple-music-discord-rpc",
         "claude-code-nix": "claude-code-nix",
         "home-manager": "home-manager",
         "homebrew-cask": "homebrew-cask",

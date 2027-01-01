@@ -24,10 +24,6 @@
       url = "github:homebrew/homebrew-cask";
       flake = false;
     };
-    apple-music-discord-rpc = {
-      url = "github:martwypoeta/apple-music-discord-rpc";
-      flake = false;
-    };
   };
 
   outputs = inputs @ {
