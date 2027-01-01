@@ -29,7 +29,7 @@
       "claude"
       "discord"
       "figma"
-      "helium-browser"
+      "zen"
       "lunar-client"
       "opencode-desktop"
       "roblox"
